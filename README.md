@@ -7,7 +7,8 @@ The package here is a small launcher. VCS itself is a private container image on
 GitHub, which the launcher downloads the first time you run it. Installing the
 package is open to everyone; **running VCS needs access from Veracity Nuclear**.
 
-> **Status:** version 0.0.1 is a demonstration of the installation, not a release.
+> **Status:** there is no official release yet. The current version is a build of VCS
+> as it is being developed; its date and source commit are in the version number.
 
 ## Before you start
 
