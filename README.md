@@ -90,6 +90,7 @@ conda env remove -n vcs
 
 | You see | What to do |
 |---|---|
+| An update says everything is installed, but there is a newer version | conda is using a list it saved earlier. Run `conda clean --index-cache -y` and update again. |
 | `unauthorized` or `invalid username/password` | You are not logged in. Run `vcs-container login`. |
 | `DENIED` while logging in | GitHub refused the token. Check that it is classic, has `read:packages` and has not expired. |
 | The login works but the download is refused | Your account has no access to the image. Ask Veracity Nuclear. |
